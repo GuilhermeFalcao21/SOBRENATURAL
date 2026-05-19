@@ -1,0 +1,283 @@
+/* ========================= */
+/* RESET GERAL */
+/* REMOVE ESPAÇAMENTOS PADRÃO */
+/* ========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+
+    /* FAZ O PADDING NÃO AUMENTAR O TAMANHO */
+    box-sizing: border-box;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body{
+
+    /* COR DE FUNDO */
+    background-color: #111;
+}
+
+/* ========================= */
+/* SEÇÃO PERSONAGENS */
+/* ========================= */
+
+.personagens{
+
+    /* COR DE FUNDO */
+    background-color: #111;
+
+    /* ESPAÇAMENTO INTERNO */
+    padding: 50px 20px;
+
+    /* FONTE */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ========================= */
+/* TÍTULO */
+/* ========================= */
+
+.personagens h2{
+
+    /* COR */
+    color: white;
+
+    /* CENTRALIZA TEXTO */
+    text-align: center;
+
+    /* TAMANHO */
+    font-size: 40px;
+
+    /* ESPAÇAMENTO ABAIXO */
+    margin-bottom: 40px;
+}
+
+/* ========================= */
+/* CONTAINER FLEX */
+/* ========================= */
+
+.container-personagens{
+
+    /* ATIVA FLEXBOX */
+    display: flex;
+
+    /* QUEBRA LINHA */
+    flex-wrap: wrap;
+
+    /* ESPAÇAMENTO ENTRE OS CARDS */
+    gap: 30px;
+
+    /* CENTRALIZA OS CARDS */
+    justify-content: center;
+
+    /* DEIXA TODOS COM A MESMA ALTURA */
+    align-items: stretch;
+}
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card-personagem{
+
+    /* LARGURA */
+    width: 250px;
+
+    /* COR */
+    background-color: #1d1d1d;
+
+    /* ARREDONDAMENTO */
+    border-radius: 10px;
+
+    /* ESPAÇAMENTO INTERNO */
+    padding: 20px;
+
+    /* FLEX INTERNO */
+    display: flex;
+
+    /* ORGANIZA EM COLUNA */
+    flex-direction: column;
+
+    /* DISTRIBUI CONTEÚDO */
+    justify-content: space-between;
+
+    /* ANIMAÇÃO */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* ========================= */
+/* HOVER */
+/* ========================= */
+
+.card-personagem:hover{
+
+    /* MOVE PRA CIMA */
+    transform: translateY(-10px);
+
+    /* SOMBRA */
+    box-shadow: 0 0 20px #ffffff2d;
+}
+
+/* ========================= */
+/* IMAGEM */
+/* ========================= */
+
+.card-personagem img{
+
+    /* LARGURA */
+    width: 100%;
+
+    /* ALTURA FIXA */
+    height: 220px;
+
+    /* EVITA DISTORÇÃO */
+    object-fit: cover;
+
+    /* COR DE FUNDO */
+    background-color: #2a2a2a;
+
+    /* ARREDONDAMENTO */
+    border-radius: 10px;
+
+    /* ESPAÇAMENTO ABAIXO */
+    margin-bottom: 15px;
+}
+
+/* ========================= */
+/* NÚMERO */
+/* ========================= */
+
+.codigo{
+
+    /* COR */
+    color: #888;
+
+    /* NEGRITO */
+    font-weight: bold;
+
+    /* ESPAÇAMENTO */
+    margin-bottom: 10px;
+}
+
+/* ========================= */
+/* NOME */
+/* ========================= */
+
+.card-personagem h3{
+
+    /* COR */
+    color: white;
+
+    /* TAMANHO */
+    font-size: 20px;
+
+    /* ESPAÇAMENTO */
+    margin-bottom: 15px;
+
+    /* ALTURA MÍNIMA */
+    min-height: 48px;
+}
+
+/* ========================= */
+/* CONTAINER DAS TAGS */
+/* ========================= */
+
+.tags{
+
+    /* FLEXBOX */
+    display: flex;
+
+    /* QUEBRA LINHA */
+    flex-wrap: wrap;
+
+    /* ESPAÇAMENTO */
+    gap: 8px;
+}
+
+/* ========================= */
+/* TAG */
+/* ========================= */
+
+.tag{
+
+    /* ESPAÇAMENTO */
+    padding: 8px 14px;
+
+    /* ARREDONDAMENTO */
+    border-radius: 5px;
+
+    /* COR DO TEXTO */
+    color: white;
+
+    /* TAMANHO */
+    font-size: 13px;
+
+    /* NEGRITO */
+    font-weight: bold;
+
+    /* AJUDA NO ALINHAMENTO */
+    display: inline-block;
+}
+
+/* ========================= */
+/* CORES DAS TAGS */
+/* ========================= */
+
+.cacador{
+    background-color: #2e8b57;
+}
+
+.humano{
+    background-color: #757575;
+}
+
+.pesquisador{
+    background-color: #3949ab;
+}
+
+.anjo{
+    background-color: #00acc1;
+}
+
+.celestial{
+    background-color: #8e24aa;
+}
+
+.demonio{
+    background-color: #d32f2f;
+}
+
+.bruxa{
+    background-color: #ff9800;
+}
+
+.rei{
+    background-color: #6d4c41;
+}
+
+/* ========================= */
+/* RESPONSIVIDADE */
+/* ========================= */
+
+@media(max-width: 600px){
+
+    /* TÍTULO MENOR */
+    .personagens h2{
+        font-size: 30px;
+    }
+
+    /* CARD RESPONSIVO */
+    .card-personagem{
+
+        /* OCUPA MAIS ESPAÇO */
+        width: 100%;
+
+        /* LIMITE */
+        max-width: 320px;
+    }
+
+}
